@@ -1,0 +1,10 @@
+INFO Application started successfully
+INFO User login successful
+WARNING Disk usage is above 80%
+INFO Data synchronization completed
+ERROR Failed to connect to payment gateway
+INFO Retrying connection
+INFO Connection established
+WARNING Cache size is nearing limit
+ERROR Timeout while processing request
+INFO Application running smoothly

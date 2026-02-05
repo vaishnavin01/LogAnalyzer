@@ -1,0 +1,6 @@
+INFO User login
+ERROR Database connection failed
+INFO Payment processed
+WARN High memory usage
+ERROR Invalid account number
+INFO Logout

@@ -1,0 +1,5 @@
+INFO Service started
+INFO User registered
+WARN Disk almost full
+ERROR Timeout occurred
+INFO Service stopped

@@ -1,0 +1,24 @@
+File app1.log
+Total Lines 6
+WARN1
+INFO 3
+ERROR 2
+---------------------------
+File app2.log
+Total Lines 10
+WARN1
+INFO 6
+ERROR 3
+---------------------------
+File app3.log
+Total Lines 10
+WARN2
+INFO 6
+ERROR 2
+---------------------------
+File app4.log
+Total Lines 5
+WARN1
+INFO 3
+ERROR 1
+---------------------------

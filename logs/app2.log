@@ -1,0 +1,10 @@
+INFO Server initialization completed
+INFO Listening on port 8080
+INFO Client request received
+ERROR NullPointerException in UserService
+INFO Attempting recovery
+WARNING Deprecated API usage detected
+INFO Recovery successful
+ERROR Database connection lost
+ERROR Database connection restored failed
+INFO Server shutdown initiated
